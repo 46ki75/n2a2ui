@@ -23,8 +23,8 @@ importers:
         specifier: ^1.1.2
         version: 1.2.0
       image-size:
-        specifier: ^2.0.4
-        version: 2.0.4
+        specifier: ^2.3.0
+        version: 2.3.0
       zod:
         specifier: ^3.25.76
         version: 3.25.76
@@ -1150,9 +1150,9 @@ packages:
     resolution: {integrity: sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q==}
     engines: {node: '>= 4'}
 
-  image-size@2.0.4:
-    resolution: {integrity: sha512-QRUkFFsRV/6fuESxb9Vkq+a0LkSrgKXuc2NEqfikiXxxN/G3tjWt5EVUlMaImRBZRZK/jRBEbYvpPYZL8t08Zw==}
-    engines: {node: '>=18'}
+  image-size@2.3.0:
+    resolution: {integrity: sha512-OirTT5/ya5cES3zMK1MHMIZMI+ibRSbLLoggn6dKJxdGI257GjXjmTz2+a5DzCSXrItGJuJb9H4pWYVMtUQ5JQ==}
+    engines: {node: '>=22'}
     hasBin: true
 
   import-fresh@3.3.1:
@@ -2889,7 +2889,7 @@ snapshots:
 
   ignore@7.0.17: {}
 
-  image-size@2.0.4: {}
+  image-size@2.3.0: {}
 
   import-fresh@3.3.1:
     dependencies:

@@ -11,11 +11,11 @@ importers:
   packages/n2a2ui:
     dependencies:
       '@a2ui/web_core':
-        specifier: ^0.17.0
-        version: 0.17.0
+        specifier: ^0.18.0
+        version: 0.18.0
       '@elmethis/core':
         specifier: ^0.26.0
-        version: 0.26.0(@a2ui/web_core@0.17.0)(stylelint@17.14.1(typescript@5.9.3))(zod@3.25.76)
+        version: 0.26.0(@a2ui/web_core@0.18.0)(stylelint@17.14.1(typescript@5.9.3))(zod@3.25.76)
       '@notionhq/client':
         specifier: ^5.35.0
         version: 5.35.0
@@ -65,8 +65,8 @@ importers:
 
 packages:
 
-  '@a2ui/web_core@0.17.0':
-    resolution: {integrity: sha512-L6csYlyQk5G3JKaYzA1nppDkEk98t0JItB+cHZ6JcQP6+TXpY4nArxXN9i7DMxS1EGeOUx8cgbdjMbWePbCehw==}
+  '@a2ui/web_core@0.18.0':
+    resolution: {integrity: sha512-XI8RDE73v3y2PrIlJBbpwWEoi2tlqgrlsJpK0vt/OkK3YTnymerp42N/N47sXLU9S1nDWO/m02UK8npnr91ibQ==}
 
   '@babel/code-frame@7.29.17':
     resolution: {integrity: sha512-IdlVpcDeoDATtN2cfmnVk0A4XJKhu7SlpGuSaiOFdko09YC1MD07WokWUSEdw5R2o4o8VObX2LzViQW6VXnzkA==}
@@ -297,8 +297,8 @@ packages:
   '@oxc-project/types@0.162.0':
     resolution: {integrity: sha512-SVukuGasuFVkkizEZzNKauDslMfxkN7zxH/62XF81EBwOutSbuiR+ZfhUNB5ub3qPou2Wdr0Pho2Q5fGal2hLQ==}
 
-  '@preact/signals-core@1.14.5':
-    resolution: {integrity: sha512-vcRv7Ityz5JVmeiVqIluLFzT/PDS/AlhHUpw3/aUWqcVUs6bDGIPXE/6RSC4evBNWYvnniozg5Syfj33al3gkg==}
+  '@preact/signals-core@1.15.0':
+    resolution: {integrity: sha512-iYhZ8rLdxFjzrBhQol4fKeSgYUJzjVEqeYeIJdT6EbcFSOpbMtA6org/SdJ2mBxVqvRJVdRD67SH+kKGpNTlMg==}
 
   '@quansync/fs@1.1.0':
     resolution: {integrity: sha512-qAPG/t3HqML1TlN7sY/pTbEjzFVAKsMjNNMGheyDosro+kT4iw2KCUoHcVdmliwWjorm4elZbgNQyU2eD97eDg==}
@@ -998,8 +998,8 @@ packages:
     resolution: {integrity: sha512-eRnCtTTtGZFpQCwhJiUOuxPQWRXVKYDn0b2PeHfXL6/Zi53SLAzAHfVhVWK2AryC/WH05kGfxhFIPvTF0SXQzg==}
     engines: {node: '>= 4.9.1'}
 
-  fastq@1.20.3:
-    resolution: {integrity: sha512-XKv5nnLs6nLF71NgiKJLIZFLkPyIEuOselLG7ujZnGrRfQK8HpvY+WqKhAJUAdLomwVHErVS4LfxFlPq0/FTAw==}
+  fastq@1.20.5:
+    resolution: {integrity: sha512-+dv5giXJKX0KDuv811PTv40wzmuwvan6gane0VJdtiThfHRFUzPIKp+Q9e1kT/oanUDCgj7ppIp8X2E2JWt8KQ==}
 
   fdir@6.5.0:
     resolution: {integrity: sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==}
@@ -1869,10 +1869,10 @@ packages:
 
 snapshots:
 
-  '@a2ui/web_core@0.17.0':
+  '@a2ui/web_core@0.18.0':
     dependencies:
       '@lit/context': 1.1.6
-      '@preact/signals-core': 1.14.5
+      '@preact/signals-core': 1.15.0
       lit: 3.3.3
       validate-color: 2.2.4
       zod: 3.25.76
@@ -1939,9 +1939,9 @@ snapshots:
     dependencies:
       postcss-selector-parser: 7.2.1
 
-  '@elmethis/core@0.26.0(@a2ui/web_core@0.17.0)(stylelint@17.14.1(typescript@5.9.3))(zod@3.25.76)':
+  '@elmethis/core@0.26.0(@a2ui/web_core@0.18.0)(stylelint@17.14.1(typescript@5.9.3))(zod@3.25.76)':
     dependencies:
-      '@a2ui/web_core': 0.17.0
+      '@a2ui/web_core': 0.18.0
       stylelint-config-css-modules: 4.7.0(stylelint@17.14.1(typescript@5.9.3))
       stylelint-config-standard: 41.1.0(stylelint@17.14.1(typescript@5.9.3))
       stylelint-value-no-unknown-custom-properties: 6.1.1(stylelint@17.14.1(typescript@5.9.3))
@@ -2085,7 +2085,7 @@ snapshots:
   '@nodelib/fs.walk@1.2.8':
     dependencies:
       '@nodelib/fs.scandir': 2.1.5
-      fastq: 1.20.3
+      fastq: 1.20.5
 
   '@notionhq/client@5.35.0': {}
 
@@ -2096,7 +2096,7 @@ snapshots:
 
   '@oxc-project/types@0.162.0': {}
 
-  '@preact/signals-core@1.14.5': {}
+  '@preact/signals-core@1.15.0': {}
 
   '@quansync/fs@1.1.0':
     dependencies:
@@ -2700,7 +2700,7 @@ snapshots:
 
   fastest-levenshtein@1.0.16: {}
 
-  fastq@1.20.3:
+  fastq@1.20.5:
     dependencies:
       reusify: 1.1.0
 

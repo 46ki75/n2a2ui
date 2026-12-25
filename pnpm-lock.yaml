@@ -11,11 +11,11 @@ importers:
   packages/n2a2ui:
     dependencies:
       '@a2ui/web_core':
-        specifier: ^0.18.0
-        version: 0.18.0
+        specifier: ^0.19.0
+        version: 0.19.0
       '@elmethis/core':
         specifier: ^0.27.0
-        version: 0.27.0(@a2ui/web_core@0.18.0)(zod@3.25.76)
+        version: 0.27.0(@a2ui/web_core@0.19.0)(zod@3.25.76)
       '@notionhq/client':
         specifier: ^5.35.2
         version: 5.35.2
@@ -65,8 +65,8 @@ importers:
 
 packages:
 
-  '@a2ui/web_core@0.18.0':
-    resolution: {integrity: sha512-XI8RDE73v3y2PrIlJBbpwWEoi2tlqgrlsJpK0vt/OkK3YTnymerp42N/N47sXLU9S1nDWO/m02UK8npnr91ibQ==}
+  '@a2ui/web_core@0.19.0':
+    resolution: {integrity: sha512-2fjC9324PtR5dmPafRy4zww8OoElXQXLx9Z6b1lLMmCHftKaWiEiySFWP7aQ4zRq57ovc2a2eP576OJj4LP3lg==}
 
   '@babel/helper-string-parser@7.29.17':
     resolution: {integrity: sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==}
@@ -1558,16 +1558,19 @@ packages:
   zod@3.25.76:
     resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
 
+  zod@4.6.7:
+    resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
+
 snapshots:
 
-  '@a2ui/web_core@0.18.0':
+  '@a2ui/web_core@0.19.0':
     dependencies:
       '@lit/context': 1.1.6
       '@preact/signals-core': 1.15.0
       lit: 3.3.3
       validate-color: 2.2.4
-      zod: 3.25.76
-      zod-to-json-schema: 3.25.2(zod@3.25.76)
+      zod: 4.6.7
+      zod-to-json-schema: 3.25.2(zod@4.6.7)
 
   '@babel/helper-string-parser@7.29.17': {}
 
@@ -1615,9 +1618,9 @@ snapshots:
   '@csstools/css-tokenizer@4.0.3':
     optional: true
 
-  '@elmethis/core@0.27.0(@a2ui/web_core@0.18.0)(zod@3.25.76)':
+  '@elmethis/core@0.27.0(@a2ui/web_core@0.19.0)(zod@3.25.76)':
     dependencies:
-      '@a2ui/web_core': 0.18.0
+      '@a2ui/web_core': 0.19.0
       stylelint-config-css-modules: 4.7.0
       stylelint-config-standard: 41.1.0
       stylelint-value-no-unknown-custom-properties: 7.0.0
@@ -2872,4 +2875,10 @@ snapshots:
     dependencies:
       zod: 3.25.76
 
+  zod-to-json-schema@3.25.2(zod@4.6.7):
+    dependencies:
+      zod: 4.6.7
+
   zod@3.25.76: {}
+
+  zod@4.6.7: {}

@@ -11,11 +11,11 @@ importers:
   packages/n2a2ui:
     dependencies:
       '@a2ui/web_core':
-        specifier: ^0.18.0
-        version: 0.18.0
+        specifier: ^0.19.1
+        version: 0.19.1
       '@elmethis/core':
         specifier: ^0.27.0
-        version: 0.27.0(@a2ui/web_core@0.18.0)(zod@3.25.76)
+        version: 0.27.0(@a2ui/web_core@0.19.1)(zod@3.25.76)
       '@notionhq/client':
         specifier: ^5.35.2
         version: 5.35.2
@@ -65,8 +65,8 @@ importers:
 
 packages:
 
-  '@a2ui/web_core@0.18.0':
-    resolution: {integrity: sha512-XI8RDE73v3y2PrIlJBbpwWEoi2tlqgrlsJpK0vt/OkK3YTnymerp42N/N47sXLU9S1nDWO/m02UK8npnr91ibQ==}
+  '@a2ui/web_core@0.19.1':
+    resolution: {integrity: sha512-f538frGzqOH/XguRu6B53mCZqCPlpQoZcFXtah5bREuqfrDj1Ezzrbq1cMBiMHAvgPI2YUH0SqiWS2BbT4DYAw==}
 
   '@babel/helper-string-parser@7.29.17':
     resolution: {integrity: sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==}
@@ -1560,7 +1560,7 @@ packages:
 
 snapshots:
 
-  '@a2ui/web_core@0.18.0':
+  '@a2ui/web_core@0.19.1':
     dependencies:
       '@lit/context': 1.1.6
       '@preact/signals-core': 1.15.0
@@ -1615,9 +1615,9 @@ snapshots:
   '@csstools/css-tokenizer@4.0.3':
     optional: true
 
-  '@elmethis/core@0.27.0(@a2ui/web_core@0.18.0)(zod@3.25.76)':
+  '@elmethis/core@0.27.0(@a2ui/web_core@0.19.1)(zod@3.25.76)':
     dependencies:
-      '@a2ui/web_core': 0.18.0
+      '@a2ui/web_core': 0.19.1
       stylelint-config-css-modules: 4.7.0
       stylelint-config-standard: 41.1.0
       stylelint-value-no-unknown-custom-properties: 7.0.0
